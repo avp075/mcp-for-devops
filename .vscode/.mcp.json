@@ -1,0 +1,21 @@
+{
+	"mcpServers": {
+		"argocd-mcp": {
+			"type": "stdio",
+			"command": "/home/aviral/.nvm/versions/node/v26.15.0/bin/npx",
+			"args": [
+				"argocd-mcp@latest",
+				"stdio"
+			],
+			"tools": [
+				"*"
+			],
+			"env": {
+				"PATH": "/home/aviral/.nvm/versions/node/v26.15.0/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+				"ARGOCD_BASE_URL": "https://localhost:8080/",
+				"ARGOCD_API_TOKEN": "<GET_FROM_DEVELOPER_TOOL>",
+				"NODE_TLS_REJECT_UNAUTHORIZED": "0"
+			}
+		}
+	}
+}
